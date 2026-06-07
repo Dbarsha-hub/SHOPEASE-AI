@@ -1864,6 +1864,50 @@
     </div>
   </footer>
 
+  <div class="chat-widget" id="chat-widget" aria-live="polite">
+    <button class="chat-fab" id="chat-fab" type="button" aria-label="Open ShopEase AI Assistant" aria-expanded="false" aria-controls="chat-panel">
+      <span class="chat-fab-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15a4 4 0 0 1-4 4H8l-5 3 1.8-4.4A4 4 0 0 1 3 15V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z" />
+        </svg>
+      </span>
+      <span class="chat-fab-label">Chat with AI</span>
+    </button>
+
+    <section class="chat-panel" id="chat-panel" aria-label="ShopEase AI Assistant" aria-hidden="true">
+      <header class="chat-header">
+        <div class="chat-brand">
+          <div class="chat-avatar" aria-hidden="true">SA</div>
+          <div>
+            <strong>ShopEase AI Assistant</strong>
+            <span>Online now</span>
+          </div>
+        </div>
+        <button class="chat-close" id="chat-close" type="button" aria-label="Close chat window">×</button>
+      </header>
+
+      <div class="chat-body" id="chat-body" role="log" aria-live="polite" aria-relevant="additions text">
+        <div class="chat-message bot">
+          <div class="chat-bubble">👋 Hi! I'm ShopEase AI Assistant. How can I help your business today?</div>
+          <div class="chat-meta-line"><span>ShopEase AI Assistant</span><time>Just now</time></div>
+        </div>
+      </div>
+
+      <div class="chat-quick-actions" aria-label="Quick actions">
+        <button class="chat-chip" type="button" data-action="Check Inventory">Check Inventory</button>
+        <button class="chat-chip" type="button" data-action="View Sales Insights">View Sales Insights</button>
+        <button class="chat-chip" type="button" data-action="Customer Support">Customer Support</button>
+        <button class="chat-chip" type="button" data-action="Book Demo">Book Demo</button>
+        <button class="chat-chip" type="button" data-action="Pricing Information">Pricing Information</button>
+      </div>
+
+      <form class="chat-input-row" id="chat-form">
+        <input id="chat-input" type="text" placeholder="Type a message..." aria-label="Type a message" autocomplete="off" />
+        <button class="chat-send" type="submit" aria-label="Send message">Send</button>
+      </form>
+    </section>
+  </div>
+
   <script src="script.js" defer></script>
 
   <script>
