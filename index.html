@@ -1,9 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark-theme">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ShopEase AI - Empowering Small Businesses with AI</title>
+  <script>
+    (function () {
+      try {
+        const storedTheme = localStorage.getItem('shopease-theme');
+        if (storedTheme === 'light') {
+          document.documentElement.classList.remove('dark-theme');
+        } else {
+          document.documentElement.classList.add('dark-theme');
+        }
+      } catch (error) {
+        document.documentElement.classList.add('dark-theme');
+      }
+    }());
+  </script>
   <style>
     :root {
       --bg: #07111f;
@@ -1090,9 +1104,6 @@
         <span class="brand-mark" aria-hidden="true"></span>
         <span>ShopEase AI</span>
       </a>
-      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
-        <span></span>
-      </button>
       <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -1102,6 +1113,14 @@
         <a href="#testimonials">Testimonials</a>
         <a href="#contact">Contact</a>
       </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
+          <span class="theme-toggle-icon" aria-hidden="true"></span>
+        </button>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
