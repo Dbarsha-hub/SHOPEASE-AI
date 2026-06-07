@@ -196,6 +196,129 @@
       backdrop-filter: blur(12px);
     }
 
+    .about-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .about-copy {
+      padding: 6px 6px 6px 0;
+    }
+
+    .eyebrow-small {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(110, 231, 255, 0.1);
+      border: 1px solid rgba(110, 231, 255, 0.14);
+      color: #c7f3ff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .about-copy h2 {
+      margin: 0;
+      font-size: clamp(1.8rem, 3vw, 3rem);
+      line-height: 1.05;
+      letter-spacing: -0.06em;
+      max-width: 12ch;
+    }
+
+    .about-copy p {
+      margin: 18px 0 0;
+      color: var(--muted);
+      line-height: 1.8;
+      max-width: 62ch;
+    }
+
+    .about-bullets {
+      display: grid;
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .about-bullet {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 16px;
+      border-radius: 20px;
+      background: rgba(7, 16, 31, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .icon-badge {
+      flex: 0 0 auto;
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, rgba(110, 231, 255, 0.18), rgba(117, 240, 200, 0.16));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #eaf7ff;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .about-bullet h3 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+    }
+
+    .about-bullet p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .about-aside {
+      display: grid;
+      gap: 14px;
+    }
+
+    .about-stat {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 20px;
+      border-radius: 22px;
+      background: rgba(7, 16, 31, 0.52);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .about-stat strong {
+      display: block;
+      font-size: 1.35rem;
+      letter-spacing: -0.04em;
+    }
+
+    .about-stat span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 4px;
+    }
+
+    .about-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .about-cta .button {
+      min-width: 160px;
+    }
+
     .section-head {
       display: flex;
       align-items: end;
@@ -239,6 +362,10 @@
       margin: 0;
       color: var(--muted);
       line-height: 1.7;
+    }
+
+    .info-card .icon-badge {
+      margin-bottom: 14px;
     }
 
     .testimonial-strip {
@@ -815,6 +942,10 @@
         grid-template-columns: 1fr;
       }
 
+      .about-layout {
+        grid-template-columns: 1fr;
+      }
+
       .visual-panel {
         min-height: auto;
         padding-bottom: 28px;
@@ -933,6 +1064,10 @@
 
       .content-panel {
         padding: 20px;
+      }
+
+      .about-copy {
+        padding-right: 0;
       }
 
       .section-head {
@@ -1080,23 +1215,105 @@
 
     <section class="content-section" id="about">
       <div class="content-panel reveal">
-        <div class="section-head">
-          <h2>About ShopEase AI</h2>
-          <p>Built for local operators who need sharper decisions, less manual work, and a clearer view of what drives growth.</p>
-        </div>
-        <div class="info-grid">
-          <article class="info-card">
-            <h3>Inventory automation</h3>
-            <p>Track fast-moving stock, reduce waste, and keep shelves ready with AI recommendations that react to real demand.</p>
-          </article>
-          <article class="info-card">
-            <h3>Customer engagement</h3>
-            <p>Send timely follow-ups, personalize outreach, and keep buyers returning with signals that highlight the right moment.</p>
-          </article>
-          <article class="info-card">
-            <h3>Sales intelligence</h3>
-            <p>Turn daily transactions into actionable patterns that help small teams forecast more confidently.</p>
-          </article>
+        <div class="about-layout">
+          <div class="about-copy">
+            <div class="eyebrow-small">About Us</div>
+            <h2>Built for the realities of small shop ownership.</h2>
+            <p>
+              Small shop owners often rely on notebooks, spreadsheets, and manual records to keep the business running.
+              That makes it hard to track inventory accurately or understand which products are actually driving sales.
+            </p>
+            <p>
+              ShopEase AI replaces guesswork with clear, data-driven guidance so owners can make faster decisions,
+              reduce operational friction, and focus on growing the business.
+            </p>
+
+            <div class="about-bullets">
+              <div class="about-bullet">
+                <div class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 6h16" />
+                    <path d="M4 12h16" />
+                    <path d="M4 18h10" />
+                    <path d="M8 6v12" />
+                  </svg>
+                </div>
+                <div>
+                  <h3>Manual records create blind spots</h3>
+                  <p>Paper logs and scattered spreadsheets make it difficult to keep up with stock movement and daily sales performance.</p>
+                </div>
+              </div>
+
+              <div class="about-bullet">
+                <div class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 12h4l3-7 4 14 3-7h4" />
+                  </svg>
+                </div>
+                <div>
+                  <h3>Inventory and sales need a single source of truth</h3>
+                  <p>ShopEase AI connects what is in stock with what is selling, so owners can see what matters at a glance.</p>
+                </div>
+              </div>
+
+              <div class="about-bullet">
+                <div class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2v20" />
+                    <path d="M17 7H9.5a3.5 3.5 0 0 0 0 7H14a3 3 0 0 1 0 6H6" />
+                  </svg>
+                </div>
+                <div>
+                  <h3>Data-driven decisions fuel growth</h3>
+                  <p>From purchasing to promotions, ShopEase AI helps businesses choose the next best action with confidence.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-cta">
+              <a class="button primary" href="#features">Explore Features</a>
+              <a class="button secondary" href="#contact">Talk to Us</a>
+            </div>
+          </div>
+
+          <div class="about-aside">
+            <div class="info-card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 7h18" />
+                  <path d="M6 7v13h12V7" />
+                  <path d="M9 11h6" />
+                </svg>
+              </div>
+              <h3>Stock visibility</h3>
+              <p>Know what is running low before it affects customers or revenue.</p>
+            </div>
+            <div class="info-card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 18V6" />
+                  <path d="M8 18V10" />
+                  <path d="M12 18V4" />
+                  <path d="M16 18V12" />
+                  <path d="M20 18V8" />
+                </svg>
+              </div>
+              <h3>Performance insights</h3>
+              <p>See sales trends clearly, without digging through notebooks or manual reports.</p>
+            </div>
+            <div class="about-stat">
+              <div>
+                <strong>One dashboard</strong>
+                <span>Inventory, customer activity, and sales in one place</span>
+              </div>
+              <div class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14" />
+                  <path d="M12 5l7 7-7 7" />
+                </svg>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
