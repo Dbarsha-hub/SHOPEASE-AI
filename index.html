@@ -43,6 +43,245 @@
       overflow-x: hidden;
     }
 
+    .site-nav {
+      position: fixed;
+      top: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 20;
+      width: min(1220px, calc(100% - 32px));
+      padding: 14px 18px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      background: rgba(7, 17, 31, 0.74);
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.28);
+      backdrop-filter: blur(18px);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      white-space: nowrap;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #c7f3ff 0%, #74dbff 50%, #7ef2cb 100%);
+      box-shadow: 0 12px 24px rgba(110, 231, 255, 0.18);
+      position: relative;
+      flex: 0 0 auto;
+    }
+
+    .brand-mark::before,
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      inset: 9px;
+      border-radius: 8px;
+      border: 2px solid rgba(6, 16, 29, 0.7);
+    }
+
+    .brand-mark::after {
+      inset: 13px 9px 9px 13px;
+      border-radius: 7px;
+      opacity: 0.8;
+    }
+
+    .nav-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .nav-toggle span {
+      position: relative;
+      display: block;
+      width: 18px;
+      height: 2px;
+      border-radius: 999px;
+      background: currentColor;
+      transition: transform 180ms ease, opacity 180ms ease;
+    }
+
+    .nav-toggle span::before,
+    .nav-toggle span::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 18px;
+      height: 2px;
+      border-radius: 999px;
+      background: currentColor;
+      transition: transform 180ms ease, top 180ms ease;
+    }
+
+    .nav-toggle span::before { top: -6px; }
+    .nav-toggle span::after { top: 6px; }
+
+    .site-nav.is-open .nav-toggle span {
+      background: transparent;
+    }
+
+    .site-nav.is-open .nav-toggle span::before {
+      top: 0;
+      transform: rotate(45deg);
+    }
+
+    .site-nav.is-open .nav-toggle span::after {
+      top: 0;
+      transform: rotate(-45deg);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-links a {
+      color: rgba(238, 243, 255, 0.8);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: 999px;
+      transition: background 180ms ease, color 180ms ease, transform 180ms ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.08);
+      transform: translateY(-1px);
+      outline: none;
+    }
+
+    .page-shell {
+      padding-top: 112px;
+    }
+
+    .content-section {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 34px 0 0;
+    }
+
+    .content-panel {
+      border-radius: 28px;
+      padding: 28px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.035));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+      backdrop-filter: blur(12px);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: clamp(1.6rem, 2.6vw, 2.4rem);
+      letter-spacing: -0.05em;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 56ch;
+      line-height: 1.7;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .info-card {
+      padding: 18px;
+      border-radius: 22px;
+      background: rgba(7, 16, 31, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .info-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+    }
+
+    .info-card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .testimonial-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .quote-card {
+      padding: 20px;
+      border-radius: 22px;
+      background: rgba(7, 16, 31, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .quote-card p {
+      margin: 0;
+      color: var(--text);
+      line-height: 1.8;
+      font-size: 1.02rem;
+    }
+
+    .quote-card span {
+      display: block;
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .contact-row {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .contact-row a {
+      color: #06101d;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
     .page-shell {
       position: relative;
       isolation: isolate;
@@ -561,10 +800,19 @@
     }
 
     @media (max-width: 1080px) {
+      .site-nav {
+        width: calc(100% - 24px);
+      }
+
       .hero {
         grid-template-columns: 1fr;
         gap: 24px;
         padding-block: 12px 30px;
+      }
+
+      .info-grid,
+      .testimonial-strip {
+        grid-template-columns: 1fr;
       }
 
       .visual-panel {
@@ -582,8 +830,48 @@
     }
 
     @media (max-width: 720px) {
+      .nav-inner {
+        position: relative;
+      }
+
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: calc(100% + 14px);
+        left: 0;
+        right: 0;
+        display: grid;
+        gap: 6px;
+        padding: 12px;
+        border-radius: 18px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        background: rgba(7, 17, 31, 0.96);
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-6px);
+        pointer-events: none;
+        transition: opacity 180ms ease, transform 180ms ease, visibility 180ms ease;
+      }
+
+      .site-nav.is-open .nav-links {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+        pointer-events: auto;
+      }
+
+      .nav-links a {
+        padding: 12px 14px;
+        border-radius: 14px;
+      }
+
       .page-shell {
         padding: 18px;
+        padding-top: 104px;
       }
 
       h1 {
@@ -638,12 +926,51 @@
         transform: none;
         margin: 10px 0;
       }
+
+      .content-section {
+        padding-top: 24px;
+      }
+
+      .content-panel {
+        padding: 20px;
+      }
+
+      .section-head {
+        align-items: start;
+        flex-direction: column;
+      }
+
+      .contact-row {
+        align-items: start;
+        flex-direction: column;
+      }
     }
   </style>
 </head>
 <body>
+  <header class="site-nav" id="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="#home" aria-label="ShopEase AI home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>ShopEase AI</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span>
+      </button>
+      <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#problems">Problems</a>
+        <a href="#features">Features</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
   <main class="page-shell">
-    <section class="hero" aria-label="ShopEase AI hero section">
+    <section class="hero" id="home" aria-label="ShopEase AI hero section">
       <div class="hero-copy">
         <div class="eyebrow reveal">
           <span class="eyebrow-dot"></span>
@@ -750,6 +1077,103 @@
         </div>
       </div>
     </section>
+
+    <section class="content-section" id="about">
+      <div class="content-panel reveal">
+        <div class="section-head">
+          <h2>About ShopEase AI</h2>
+          <p>Built for local operators who need sharper decisions, less manual work, and a clearer view of what drives growth.</p>
+        </div>
+        <div class="info-grid">
+          <article class="info-card">
+            <h3>Inventory automation</h3>
+            <p>Track fast-moving stock, reduce waste, and keep shelves ready with AI recommendations that react to real demand.</p>
+          </article>
+          <article class="info-card">
+            <h3>Customer engagement</h3>
+            <p>Send timely follow-ups, personalize outreach, and keep buyers returning with signals that highlight the right moment.</p>
+          </article>
+          <article class="info-card">
+            <h3>Sales intelligence</h3>
+            <p>Turn daily transactions into actionable patterns that help small teams forecast more confidently.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="problems">
+      <div class="content-panel reveal">
+        <div class="section-head">
+          <h2>Problems we solve</h2>
+          <p>Small businesses often lose time to guesswork, stockouts, scattered customer data, and slow reporting.</p>
+        </div>
+        <div class="info-grid">
+          <article class="info-card"><h3>Missed restock moments</h3><p>Know when inventory is running low before it affects sales.</p></article>
+          <article class="info-card"><h3>Disconnected customer outreach</h3><p>Keep engagement coordinated across promotions, follow-ups, and repeat purchases.</p></article>
+          <article class="info-card"><h3>Limited visibility</h3><p>See what is happening now and what is likely to happen next.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="features">
+      <div class="content-panel reveal">
+        <div class="section-head">
+          <h2>Core features</h2>
+          <p>A focused toolkit designed to feel premium, fast, and practical for small business teams.</p>
+        </div>
+        <div class="info-grid">
+          <article class="info-card"><h3>Smart alerts</h3><p>Get notified when inventory, demand, or customer activity needs attention.</p></article>
+          <article class="info-card"><h3>Sales dashboards</h3><p>Review trends through dashboards that turn data into decisions.</p></article>
+          <article class="info-card"><h3>Predictive insights</h3><p>Use AI guidance to forecast demand and prioritize the right actions.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="benefits">
+      <div class="content-panel reveal">
+        <div class="section-head">
+          <h2>Benefits</h2>
+          <p>Less manual work, stronger customer loyalty, and better visibility across the business.</p>
+        </div>
+        <div class="info-grid">
+          <article class="info-card"><h3>Save time</h3><p>Automate repetitive checks and focus your team on serving customers.</p></article>
+          <article class="info-card"><h3>Increase revenue</h3><p>Spot sales opportunities earlier and act on them with confidence.</p></article>
+          <article class="info-card"><h3>Improve retention</h3><p>Reach customers with more relevant messaging and follow-up timing.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="testimonials">
+      <div class="content-panel reveal">
+        <div class="section-head">
+          <h2>Testimonials</h2>
+          <p>Designed to reflect the kind of outcomes small business owners want from an AI platform.</p>
+        </div>
+        <div class="testimonial-strip">
+          <div class="quote-card">
+            <p>“ShopEase AI gave us clearer inventory signals and cut the guesswork out of our weekly planning.”</p>
+            <span>Retail owner, neighborhood market</span>
+          </div>
+          <div class="quote-card">
+            <p>“Customer follow-ups became easier, and we started seeing better repeat visits almost immediately.”</p>
+            <span>Founder, local specialty store</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="contact">
+      <div class="content-panel reveal">
+        <div class="section-head">
+          <h2>Contact</h2>
+          <p>Start a conversation about inventory, engagement, or sales insights for your business.</p>
+        </div>
+        <div class="contact-row">
+          <p style="margin:0;color:var(--muted);line-height:1.7;max-width:58ch;">Book a demo to see how ShopEase AI can support your storefront with smarter operations and cleaner insights.</p>
+          <a class="button primary" href="mailto:hello@shopease.ai">hello@shopease.ai</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <script>
@@ -767,6 +1191,28 @@
 
     const dashboard = document.querySelector('.dashboard');
     const visualPanel = document.querySelector('.visual-panel');
+    const siteNav = document.getElementById('site-nav');
+    const navToggle = document.getElementById('nav-toggle');
+    const navLinks = document.querySelectorAll('#primary-nav a');
+
+    const closeMenu = () => {
+      siteNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    };
+
+    const toggleMenu = () => {
+      const isOpen = siteNav.classList.toggle('is-open');
+      navToggle.setAttribute('aria-expanded', String(isOpen));
+    };
+
+    navToggle.addEventListener('click', toggleMenu);
+    navLinks.forEach((link) => link.addEventListener('click', closeMenu));
+
+    window.addEventListener('resize', () => {
+      if (!window.matchMedia('(max-width: 720px)').matches) {
+        closeMenu();
+      }
+    });
 
     document.addEventListener('pointermove', (event) => {
       if (window.matchMedia('(max-width: 1080px)').matches) return;
