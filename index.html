@@ -1150,84 +1150,152 @@
       <div class="visual-panel" aria-hidden="true">
         <div class="glow-ring"></div>
         <div class="floating-pill pill-1">
-          <strong>Inventory Sync</strong>
-          <span>18 items low in stock</span>
+          <strong>Monthly Revenue</strong>
+          <span>₹1,24,500 this month</span>
         </div>
         <div class="floating-pill pill-2">
-          <strong>Sales Signal</strong>
-          <span>Revenue up 24% this week</span>
+          <strong>Weekly Growth</strong>
+          <span>+12% vs last month</span>
         </div>
         <div class="floating-pill pill-3">
-          <strong>Customer Pulse</strong>
-          <span>42 repeat buyers engaged</span>
+          <strong>Low Stock Alerts</strong>
+          <span>12 items need restock</span>
         </div>
 
-        <div class="dashboard">
+        <div class="dashboard dashboard-analytics">
           <div class="window-bar">
             <div class="traffic-lights" aria-hidden="true">
               <span></span><span></span><span></span>
             </div>
-            <div class="dashboard-title">ShopEase AI Dashboard</div>
+            <div class="dashboard-title">ShopEase AI Retail Dashboard</div>
           </div>
 
-          <div class="stat-grid">
-            <div class="stat-card">
-              <div class="stat-label">Inventory Health</div>
-              <p class="stat-value">94%</p>
-              <div class="stat-note">Optimal stock coverage</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-label">Customer Engagement</div>
-              <p class="stat-value">+38%</p>
-              <div class="stat-note">Messages responded to</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-label">Revenue Forecast</div>
-              <p class="stat-value">$28K</p>
-              <div class="stat-note">Projected this month</div>
-            </div>
+          <div class="dashboard-metrics">
+            <article class="metric-card stat-card">
+              <div class="stat-label">Revenue Card</div>
+              <p class="stat-value">₹1,24,500</p>
+              <div class="stat-note">Monthly Revenue: +12%</div>
+            </article>
+            <article class="metric-card stat-card">
+              <div class="stat-label">Customer Card</div>
+              <p class="stat-value">1,245</p>
+              <div class="stat-note">Active Customers: +8%</div>
+            </article>
+            <article class="metric-card stat-card">
+              <div class="stat-label">Inventory Card</div>
+              <p class="stat-value">245</p>
+              <div class="stat-note">Total Products · Low Stock Alerts: 12</div>
+            </article>
+            <article class="metric-card stat-card">
+              <div class="stat-label">Sales Card</div>
+              <p class="stat-value">₹8,450</p>
+              <div class="stat-note">Today's Sales</div>
+            </article>
+          </div>
 
-            <div class="chart-card">
+          <div class="dashboard-grid">
+            <section class="dashboard-panel dashboard-panel-wide chart-card">
               <div class="chart-header">
-                <h2>Weekly sales trend</h2>
-                <div class="chart-chip">AI boosted</div>
+                <h2>Monthly Revenue Trend</h2>
+                <div class="chart-chip">April to September</div>
               </div>
-              <div class="bars">
-                <div class="bar-wrap"><div class="bar" style="height: 64%; animation-delay: 0s;"></div><div class="bar-label">Mon</div></div>
-                <div class="bar-wrap"><div class="bar alt" style="height: 54%; animation-delay: 0.08s;"></div><div class="bar-label">Tue</div></div>
-                <div class="bar-wrap"><div class="bar" style="height: 78%; animation-delay: 0.16s;"></div><div class="bar-label">Wed</div></div>
-                <div class="bar-wrap"><div class="bar alt" style="height: 66%; animation-delay: 0.24s;"></div><div class="bar-label">Thu</div></div>
-                <div class="bar-wrap"><div class="bar" style="height: 84%; animation-delay: 0.32s;"></div><div class="bar-label">Fri</div></div>
-                <div class="bar-wrap"><div class="bar alt" style="height: 92%; animation-delay: 0.4s;"></div><div class="bar-label">Sat</div></div>
-                <div class="bar-wrap"><div class="bar" style="height: 72%; animation-delay: 0.48s;"></div><div class="bar-label">Sun</div></div>
-                <div class="bar-wrap"><div class="bar alt" style="height: 58%; animation-delay: 0.56s;"></div><div class="bar-label">Now</div></div>
+              <svg class="revenue-chart" viewBox="0 0 600 220" role="img" aria-label="Monthly revenue trend chart">
+                <defs>
+                  <linearGradient id="revenueGradient" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#3b82f6" />
+                    <stop offset="100%" stop-color="#0ea5e9" />
+                  </linearGradient>
+                </defs>
+                <path d="M30 166 C 90 146, 130 120, 180 128 S 270 98, 320 104 S 420 72, 470 80 S 540 58, 570 48" fill="none" stroke="url(#revenueGradient)" stroke-width="5" stroke-linecap="round"/>
+                <path d="M30 166 C 90 146, 130 120, 180 128 S 270 98, 320 104 S 420 72, 470 80 S 540 58, 570 48 L 570 200 L 30 200 Z" fill="rgba(59, 130, 246, 0.12)"/>
+                <g fill="#eff8ff">
+                  <circle cx="30" cy="166" r="4" />
+                  <circle cx="180" cy="128" r="4" />
+                  <circle cx="320" cy="104" r="4" />
+                  <circle cx="470" cy="80" r="4" />
+                  <circle cx="570" cy="48" r="4" />
+                </g>
+              </svg>
+              <div class="chart-axis-labels">
+                <span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span>
               </div>
-            </div>
+            </section>
 
-            <div class="list-card">
-              <h2>AI recommendations</h2>
-              <div class="list-item">
-                <div>
-                  <p class="item-title">Restock best-seller bundles</p>
-                  <p class="item-subtitle">Demand likely to spike before the weekend.</p>
-                </div>
-                <div class="badge good">High impact</div>
+            <section class="dashboard-panel dashboard-panel-mid">
+              <div class="chart-header">
+                <h2>Weekly Sales Performance</h2>
+                <div class="chart-chip">This week</div>
               </div>
-              <div class="list-item">
-                <div>
-                  <p class="item-title">Launch a re-engagement campaign</p>
-                  <p class="item-subtitle">48 dormant customers match your latest offer.</p>
-                </div>
-                <div class="badge info">Today</div>
+              <div class="weekly-bars">
+                <div class="weekly-bar-wrap"><div class="weekly-bar" style="height: 56%;"></div><span>Mon</span></div>
+                <div class="weekly-bar-wrap"><div class="weekly-bar alt" style="height: 48%;"></div><span>Tue</span></div>
+                <div class="weekly-bar-wrap"><div class="weekly-bar" style="height: 64%;"></div><span>Wed</span></div>
+                <div class="weekly-bar-wrap"><div class="weekly-bar alt" style="height: 58%;"></div><span>Thu</span></div>
+                <div class="weekly-bar-wrap"><div class="weekly-bar" style="height: 72%;"></div><span>Fri</span></div>
+                <div class="weekly-bar-wrap"><div class="weekly-bar alt" style="height: 84%;"></div><span>Sat</span></div>
+                <div class="weekly-bar-wrap"><div class="weekly-bar" style="height: 66%;"></div><span>Sun</span></div>
               </div>
-              <div class="list-item">
-                <div>
-                  <p class="item-title">Review underperforming SKUs</p>
-                  <p class="item-subtitle">Three products are below target conversion.</p>
-                </div>
-                <div class="badge warn">Needs review</div>
+            </section>
+
+            <section class="dashboard-panel dashboard-panel-mid ai-insights-panel">
+              <div class="chart-header">
+                <h2>AI Insights Panel</h2>
+                <div class="chart-chip">Live</div>
               </div>
-            </div>
+              <div class="insight-list">
+                <div class="insight-item">
+                  <span class="insight-dot"></span>
+                  <p>Premium Rice generated ₹18,000 revenue this month.</p>
+                </div>
+                <div class="insight-item">
+                  <span class="insight-dot warn"></span>
+                  <p>Cooking Oil stock is running low.</p>
+                </div>
+                <div class="insight-item">
+                  <span class="insight-dot accent"></span>
+                  <p>Weekend sales are expected to increase by 15%.</p>
+                </div>
+                <div class="insight-item">
+                  <span class="insight-dot good"></span>
+                  <p>Snacks category is outperforming expectations.</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="dashboard-panel dashboard-panel-wide products-panel">
+              <div class="chart-header">
+                <h2>Top Selling Products</h2>
+                <div class="chart-chip">Ranked by revenue</div>
+              </div>
+              <div class="products-layout">
+                <div class="products-table-wrap">
+                  <table class="products-table">
+                    <thead>
+                      <tr>
+                        <th>Product</th>
+                        <th>Category</th>
+                        <th>Revenue</th>
+                        <th>Qty Sold</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>1. Premium Rice</td><td>Grocery</td><td>₹18,000</td><td>120</td></tr>
+                      <tr><td>2. Cooking Oil</td><td>Grocery</td><td>₹15,200</td><td>88</td></tr>
+                      <tr><td>3. Biscuits</td><td>Snacks</td><td>₹11,500</td><td>230</td></tr>
+                      <tr><td>4. Soft Drinks</td><td>Beverage</td><td>₹10,750</td><td>164</td></tr>
+                      <tr><td>5. Detergent</td><td>Home Care</td><td>₹9,400</td><td>72</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="products-bars">
+                  <div class="product-bar-row"><span>Premium Rice</span><div class="product-bar"><div style="width: 100%"></div></div></div>
+                  <div class="product-bar-row"><span>Cooking Oil</span><div class="product-bar"><div style="width: 84%"></div></div></div>
+                  <div class="product-bar-row"><span>Biscuits</span><div class="product-bar"><div style="width: 74%"></div></div></div>
+                  <div class="product-bar-row"><span>Soft Drinks</span><div class="product-bar"><div style="width: 68%"></div></div></div>
+                  <div class="product-bar-row"><span>Detergent</span><div class="product-bar"><div style="width: 62%"></div></div></div>
+                </div>
+              </div>
+            </section>
           </div>
         </div>
       </div>
